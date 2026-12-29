@@ -14,9 +14,13 @@ I have a genuine passion for teaching and enjoy explaining ideas clearly and lea
 
 ## 🛠️ Skills
 
-- **Technical:** Cyber security fundamentals, exposure to AI and ML concepts
+- **Technical:** Python programming fundamentals, cyber security fundamentals, exposure to AI and ML concepts
 - **Content:** Content creation
 - **Interpersonal:** Teaching and facilitation, leadership, public speaking, teamwork, empathy, time management
+
+## 📜 Certifications
+
+- **Programming Fundamentals using Python - Part 1**, Infosys Springboard (October 2026)
 
 ## 🤝 Leadership and activities
 
